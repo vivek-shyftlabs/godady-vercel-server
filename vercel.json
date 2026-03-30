@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.contentmgmtprod/.ca/$1",
+      "permanent": true
+    }
+  ]
+}
